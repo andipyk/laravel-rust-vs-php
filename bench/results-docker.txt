@@ -1,0 +1,15 @@
+== laravel-rust 0.1.2 release (docker 2cpu/1g)  2026-12-02 01:12  idle RSS: 17 MB
+/up                      req/s 36183.12  p50    1 ms  p99     4 ms  peak RSS   20 MB  failed 0 non2xx 0  (runs: 35561.62 36587.69 36183.12)
+/api/posts?page=2        req/s  1056.32  p50   46 ms  p99    70 ms  peak RSS   30 MB  failed 0 non2xx 0  (runs: 1056.32 1044.48 1057.04)
+/api/posts?page=2000     req/s   238.61  p50  206 ms  p99   276 ms  peak RSS   33 MB  failed 0 non2xx 0  (runs: 241.33 238.61 231.62)
+/posts?page=2            req/s   713.27  p50   70 ms  p99    97 ms  peak RSS   36 MB  failed 0 non2xx 0  (runs: 714.90 713.27 705.45)
+== laravel 13.45 + octane 2.26 frankenphp, 2 workers (docker 2cpu/1g)  2026-12-02 01:14  idle RSS: 130 MB
+/up                      req/s  3416.71  p50   12 ms  p99    37 ms  peak RSS  125 MB  failed 0 non2xx 0  (runs: 3414.06 3452.73 3416.71)
+/api/posts?page=2        req/s   190.43  p50  257 ms  p99   320 ms  peak RSS  131 MB  failed 0 non2xx 0  (runs: 242.96 190.43 179.08)
+/api/posts?page=2000     req/s    60.44  p50  814 ms  p99   983 ms  peak RSS  140 MB  failed 0 non2xx 0  (runs: 60.79 60.44 60.02)
+/posts?page=2            req/s   140.12  p50  356 ms  p99   436 ms  peak RSS  142 MB  failed 0 non2xx 0  (runs: 140.12 130.74 142.26)
+== laravel 13.45 php 8.5 frankenphp classic (docker 2cpu/1g)  2026-12-02 01:22  idle RSS: 64 MB
+/up                      req/s  1018.52  p50   40 ms  p99    93 ms  peak RSS   69 MB  failed 4857 non2xx 0  (runs: 1018.52 1031.10 981.94)
+/api/posts?page=2        req/s   136.87  p50  365 ms  p99   421 ms  peak RSS   76 MB  failed 0 non2xx 0  (runs: 136.06 136.87 137.85)
+/api/posts?page=2000     req/s    59.85  p50  839 ms  p99   929 ms  peak RSS   75 MB  failed 0 non2xx 0  (runs: 60.11 56.34 59.85)
+/posts?page=2            req/s   108.35  p50  462 ms  p99   522 ms  peak RSS   78 MB  failed 0 non2xx 0  (runs: 107.40 110.33 108.35)

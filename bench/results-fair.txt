@@ -1,0 +1,10 @@
+== laravel-rust, DB_MAX_CONNECTIONS=2 (docker 2cpu/1g)  2026-12-02 01:31  idle RSS: 18 MB
+/up                      req/s 36349.89  p50    1 ms  p99     5 ms  peak RSS   20 MB  failed 0 non2xx 0  (runs: 32139.67 36349.89 36641.04)
+/api/posts?page=2        req/s   386.72  p50  133 ms  p99   152 ms  peak RSS   31 MB  failed 0 non2xx 0  (runs: 386.72 381.61 416.63)
+/api/posts?page=2000     req/s    83.48  p50  596 ms  p99   699 ms  peak RSS   32 MB  failed 0 non2xx 0  (runs: 84.20 82.28 83.48)
+/posts?page=2            req/s   322.25  p50  154 ms  p99   194 ms  peak RSS   41 MB  failed 0 non2xx 0  (runs: 343.79 322.25 319.08)
+== laravel 13.45 + octane, 8 workers (docker 2cpu/1g)  2026-12-02 01:36  idle RSS: 166 MB
+/up                      req/s  3127.05  p50   14 ms  p99    60 ms  peak RSS  158 MB  failed 0 non2xx 0  (runs: 3127.05 3188.09 3082.87)
+/api/posts?page=2        req/s   265.10  p50  192 ms  p99   275 ms  peak RSS  151 MB  failed 0 non2xx 0  (runs: 275.42 265.10 261.27)
+/api/posts?page=2000     req/s   112.03  p50  443 ms  p99   585 ms  peak RSS  139 MB  failed 0 non2xx 0  (runs: 112.80 112.03 108.12)
+/posts?page=2            req/s   162.98  p50  298 ms  p99   416 ms  peak RSS  142 MB  failed 0 non2xx 0  (runs: 160.14 183.67 162.98)

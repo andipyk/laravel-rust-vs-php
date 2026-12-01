@@ -1,0 +1,5 @@
+== laravel-rust 0.1.2 (release)  2026-12-02 00:47  idle RSS: 23 MB
+/up                      req/s 82155.77  p50    0 ms  p99     2 ms  peak RSS   29 MB  failed 0 non2xx 0  (runs: 99064.83 81353.73 82155.77)
+/api/posts?page=2        req/s  1119.22  p50   43 ms  p99    71 ms  peak RSS   45 MB  failed 0 non2xx 0  (runs: 1079.76 1124.53 1119.22)
+/api/posts?page=2000     req/s   236.72  p50  202 ms  p99   268 ms  peak RSS   48 MB  failed 0 non2xx 0  (runs: 259.70 233.53 236.72)
+/posts?page=2            req/s   732.04  p50   67 ms  p99    90 ms  peak RSS   54 MB  failed 0 non2xx 0  (runs: 732.04 724.01 739.38)
